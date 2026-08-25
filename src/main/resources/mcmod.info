@@ -1,0 +1,16 @@
+[
+{
+  "modid": "coloredhitboxes",
+  "name": "Colored Hitboxes",
+  "description": "hypixel bedwars colored hitboxes.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "https://www.youtube.com/@awayxd",
+  "updateUrl": "",
+  "authorList": ["away"],
+  "credits": "",
+  "logoFile": "icon.png",
+  "screenshots": [],
+  "dependencies": []
+}
+]
